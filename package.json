@@ -1,0 +1,11 @@
+{
+  "name": "reaktorsim-pwr",
+  "version": "1.0.0",
+  "description": "Simulator reaktor nuklir PWR interaktif untuk edukasi (kinetika titik, reaksi berantai, skema pembangkit).",
+  "private": true,
+  "scripts": {
+    "test": "node tests/physics.test.js",
+    "build": "node tools/build.js"
+  },
+  "license": "MIT"
+}
